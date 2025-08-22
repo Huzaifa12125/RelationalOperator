@@ -1,0 +1,11 @@
+# Program to evaluate the functionality of relational operators
+a=input("Enter the value of a: ")
+b=input("Enter the value of b: ")
+print("-"*40)
+print("{} > {} = {}".format(a,b,a>b))
+print("{} < {} = {}".format(a,b,a<b))
+print("{} == {} = {}".format(a,b,a==b))
+print("{} != {} = {}".format(a,b,a!=b))
+print("{} >= {} = {}".format(a,b,a>=b))
+print("{} <= {} = {}".format(a,b,a<=b))
+print("-"*40)
